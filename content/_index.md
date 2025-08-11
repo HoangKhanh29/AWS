@@ -9,7 +9,7 @@ chapter : false
 ### Overall
 Trong bài lab này, bạn sẽ học những kiến thức cơ bản về việc phát triển các pipeline ETL dạng khai báo bằng cách sử dụng Amazon Kinesis Data Streams, AWS Lambda và Amazon S3. Bạn sẽ thiết lập một pipeline xử lý dữ liệu thời gian thực, trong đó dữ liệu được thu thập bởi Kinesis, xử lý bởi Lambda và sau đó được lưu trữ trong S3 để phân tích thêm hoặc lưu trữ lâu dài.
 
-![ConnectPrivate](/images/log-arrc.jpg) 
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/log-arrc.jpg) 
 
 ### Content
  1. [Introduction](1-introduce/)
