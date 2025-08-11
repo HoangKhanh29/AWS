@@ -13,8 +13,8 @@ In this step, after creating Role, we will create Lambda, producer and select da
     - Search **Lambda**.
     - Click **Lambda**, then click **Create a function** to confirm.
 
-![ConnectPrivate](/images/2.prerequisite/B-1.png)
-![ConnectPrivate](/images/2.prerequisite/B-2.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/2.prerequisite/B-1.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/2.prerequisite/B-2.png)
 
 2. Go to [Create function](https://ap-southeast-1.console.aws.amazon.com/lambda/home?region=ap-southeast-1#/create/function?firstrun=true&intent=authorFromScratch)
     - Create:producer,customer#1,customer#2 /Name: **producer,customer#1,customer#2**.
@@ -22,7 +22,7 @@ In this step, after creating Role, we will create Lambda, producer and select da
     - Click **Use an existing role**
     - Click **data-streaming-system-role**
 
-![ConnectPrivate](/images/2.prerequisite/B-3.png)
-![ConnectPrivate](/images/2.prerequisite/B-4.png)
-![ConnectPrivate](/images/2.prerequisite/B-5.png)
-![ConnectPrivate](/images/2.prerequisite/B-6.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/2.prerequisite/B-3.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/2.prerequisite/B-4.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/2.prerequisite/B-5.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/2.prerequisite/B-6.png)

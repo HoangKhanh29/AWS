@@ -15,7 +15,7 @@ Workshop này hướng dẫn bạn xây dựng một hệ thống thông báo v�
 
 Khuyến nghị: Bắt đầu với Option 1 để nắm các khái niệm serverless cơ bản, sau đó chuyển sang Option 2 để khám phá các tính năng nâng cao.
 
-![ConnectPrivate](/images/log-arrc.jpg) 
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/log-arrc.jpg) 
 
 ### Nội dung
 

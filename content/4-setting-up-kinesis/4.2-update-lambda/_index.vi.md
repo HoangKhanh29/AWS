@@ -61,7 +61,7 @@ async function sendToKinesis(payload, partitionKey) {
   });
 }
 ```
-![ConnectPrivate](/images/4.kinesis/D-4.png)  
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-4.png)  
 2. Vào **Lambda Consumer#1** và **Lambda Consumer#2**\
     - Chỉnh sửa mã của **Consumer#1** và **Consumer#2**\
     - Thay **cusumer#1** bằng **cusumer#2**
@@ -86,12 +86,12 @@ async function sendToKinesis(payload, partitionKey) {
    }
  };
 ```
-![ConnectPrivate](/images/4.kinesis/D-5.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-5.png)
 
 3. Thêm **Trigger**
     - Vào **Lambda Customer#1** và **Lambda Customer#2**
     - Nhấn Add trigger
     - Chọn VPC Lattice
-    ![ConnectPrivate](/images/4.kinesis/D-6.png)
-    ![ConnectPrivate](/images/4.kinesis/D-7.png)
-    ![ConnectPrivate](/images/4.kinesis/D-8.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-6.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-7.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-8.png)

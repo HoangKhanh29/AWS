@@ -61,7 +61,7 @@ async function sendToKinesis(payload, partitionKey) {
   });
 }
 ```
-![ConnectPrivate](/images/4.kinesis/D-4.png)  
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-4.png)  
 2. Go to **Lambda Consumer#1** and **Lambda Consumer#2**\
     - Correct the code of **Consumer#1** and **Consumer#2**\
     - Replace **cusumer#1** with **cusumer#2**
@@ -85,12 +85,12 @@ async function sendToKinesis(payload, partitionKey) {
    }
  };
 ```
-![ConnectPrivate](/images/4.kinesis/D-5.png)
+![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-5.png)
 
 3. Add **Trigger**
     - Go to **Lambda Customer#1** and **Lambda Customer#2**
     - Click Add trigger
     - Click VPC Lattice
-    ![ConnectPrivate](/images/4.kinesis/D-6.png)
-    ![ConnectPrivate](/images/4.kinesis/D-7.png)
-    ![ConnectPrivate](/images/4.kinesis/D-8.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-6.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-7.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/4.kinesis/D-8.png)

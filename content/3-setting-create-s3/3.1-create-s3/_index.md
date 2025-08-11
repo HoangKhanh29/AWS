@@ -10,7 +10,7 @@ pre : " <b> 3.1 </b> "
     - Click S3.
     - Click Create bucket.
     - Name jinmeister-datasource.
-    ![ConnectPrivate](/images/3.s3/B-7.png)
-    ![ConnectPrivate](/images/3.s3/B-8.png)  
-    ![ConnectPrivate](/images/3.s3/B-9.png)    
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/B-7.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/B-8.png)  
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/B-9.png)    
     - Click Enable.

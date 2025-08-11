@@ -11,10 +11,10 @@ pre : " <b> 3.2 </b> "
     - Click Properties
     - Click Event Notifications
     - Click Create event notification
-    ![ConnectPrivate](/images/3.s3/B-10.png)  
-    ![ConnectPrivate](/images/3.s3/C-1.1.png)
-    ![ConnectPrivate](/images/3.s3/C-2.2.png)  
-    ![ConnectPrivate](/images/3.s3/C-3.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/B-10.png)  
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/C-1.1.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/C-2.2.png)  
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/C-3.png)
 
 2. Go to **Create Event Notification**
     - Name: data-upload / .txt .
@@ -22,8 +22,8 @@ pre : " <b> 3.2 </b> "
     - Click Lambada Function.
     - Click choose from your Lambda function.
     - Lambda function: producer.
-    ![ConnectPrivate](/images/3.s3/C-4.1.png)
-    ![ConnectPrivate](/images/3.s3/C-5.png)
-    ![ConnectPrivate](/images/3.s3/C-6.png)
-    ![ConnectPrivate](/images/3.s3/C-7.1.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/C-4.1.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/C-5.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/C-6.png)
+    ![ConnectPrivate](https://hoangkhanh29.github.io/AWS/images/3.s3/C-7.1.png)
 
